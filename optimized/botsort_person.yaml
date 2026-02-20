@@ -1,0 +1,26 @@
+tracker_type: botsort
+
+# Detection thresholds
+track_high_thresh: 0.5
+track_low_thresh: 0.1
+new_track_thresh: 0.6
+
+# Matching
+match_thresh: 0.8
+fuse_score: True
+
+# Buffer
+track_buffer: 30
+
+# Proximity + Appearance
+proximity_thresh: 0.5
+appearance_thresh: 0.25
+
+# GMC (global motion compensation)
+gmc_method: sparseOptFlow
+
+# ReID
+with_reid: True
+model: auto
+reid_model: osnet_x0_25
+reid_weights: null

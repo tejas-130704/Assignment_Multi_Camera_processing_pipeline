@@ -1,0 +1,15 @@
+{
+    "total_frames": 211,
+    "total_time_sec": 10.864051103591919,
+    "overall_fps": 19.421852676138304,
+    "per_camera_fps": {
+        "cam1": 19.421852676138304
+    },
+    "avg_latency_sec": 0.048452848506764776,
+    "p95_latency_sec": 0.1634535789489746,
+    "cpu_usage_percent": 0.0,
+    "gpu_memory_allocated_GB": null,
+    "model_size_mb": null,
+    "hota_score_approx": null,
+    "avg_detections_per_frame": 0
+}

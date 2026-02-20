@@ -1,0 +1,29 @@
+[
+    {
+        "timestamp": "2026-02-18 17:19:05.971511",
+        "zones": {
+            "no-zones": {
+                "average_occupancy": 7.53,
+                "level": "High"
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-18 17:19:39.027599",
+        "zones": {
+            "no-zones": {
+                "average_occupancy": 6.79,
+                "level": "High"
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-18 17:20:05.962467",
+        "zones": {
+            "no-zones": {
+                "average_occupancy": 5.38,
+                "level": "High"
+            }
+        }
+    }
+]

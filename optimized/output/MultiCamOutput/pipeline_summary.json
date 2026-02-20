@@ -1,0 +1,33 @@
+{
+    "pipeline": "optimized_v2",
+    "session_wall_time_sec": 68.735,
+    "cameras_processed": 2,
+    "total_frames_processed": 277,
+    "total_unique_persons": 1369,
+    "per_camera": [
+        {
+            "camera_id": "cam2",
+            "video_path": "videos/vid1.webm",
+            "priority": "medium",
+            "final_skip_interval": 2,
+            "frames_processed": 97,
+            "wall_time_sec": 49.443,
+            "avg_fps": 1.96,
+            "avg_persons_per_frame": 5.41,
+            "unique_persons_tracked": 484,
+            "heatmap_intervals_saved": 4
+        },
+        {
+            "camera_id": "cam1",
+            "video_path": "videos/vid.webm",
+            "priority": "high",
+            "final_skip_interval": 1,
+            "frames_processed": 180,
+            "wall_time_sec": 68.656,
+            "avg_fps": 2.62,
+            "avg_persons_per_frame": 4.97,
+            "unique_persons_tracked": 885,
+            "heatmap_intervals_saved": 4
+        }
+    ]
+}

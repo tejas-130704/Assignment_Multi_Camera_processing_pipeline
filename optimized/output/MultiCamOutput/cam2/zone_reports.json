@@ -1,0 +1,99 @@
+[
+    {
+        "timestamp": "2026-02-20 13:53:15.478563",
+        "zones": {
+            "no-zones": {
+                "avg_occupancy": 6.55,
+                "current_occupancy": 6,
+                "unique_visitors": 6,
+                "track_ids": [
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "14"
+                ],
+                "density_level": "High",
+                "alert_triggered": true
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-20 13:53:16.860454",
+        "zones": {
+            "no-zones": {
+                "avg_occupancy": 6.05,
+                "current_occupancy": 7,
+                "unique_visitors": 7,
+                "track_ids": [
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5",
+                    "7",
+                    "29"
+                ],
+                "density_level": "High",
+                "alert_triggered": true
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-20 13:53:18.498758",
+        "zones": {
+            "no-zones": {
+                "avg_occupancy": 5.15,
+                "current_occupancy": 5,
+                "unique_visitors": 5,
+                "track_ids": [
+                    "3",
+                    "4",
+                    "5",
+                    "22",
+                    "29"
+                ],
+                "density_level": "High",
+                "alert_triggered": true
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-20 13:53:19.933459",
+        "zones": {
+            "no-zones": {
+                "avg_occupancy": 4.6,
+                "current_occupancy": 4,
+                "unique_visitors": 4,
+                "track_ids": [
+                    "29",
+                    "3",
+                    "4",
+                    "5"
+                ],
+                "density_level": "Medium",
+                "alert_triggered": false
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-20 13:53:21.100792",
+        "zones": {
+            "no-zones": {
+                "avg_occupancy": 4.5,
+                "current_occupancy": 5,
+                "unique_visitors": 5,
+                "track_ids": [
+                    "3",
+                    "4",
+                    "5",
+                    "44",
+                    "29"
+                ],
+                "density_level": "Medium",
+                "alert_triggered": false
+            }
+        }
+    }
+]

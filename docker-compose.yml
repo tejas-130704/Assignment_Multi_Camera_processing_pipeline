@@ -1,0 +1,77 @@
+name: multicam-tracker
+
+# ─────────────────────────────────────────────────────────────
+# Common GPU resource reservation (reused across services)
+# ─────────────────────────────────────────────────────────────
+x-gpu: &gpu
+  deploy:
+    resources:
+      reservations:
+        devices:
+          - driver: nvidia
+            count: 1
+            capabilities: [gpu]
+
+# ─────────────────────────────────────────────────────────────
+# Services
+# ─────────────────────────────────────────────────────────────
+services:
+
+  # ── Baseline single-camera pipeline ─────────────────────────
+  baseline:
+    profiles: [baseline]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: multicam-tracker:latest
+    working_dir: /app/baseline
+    command: python main.py
+    <<: *gpu
+    volumes:
+      # Mount model weights (not baked into image)
+      - ./baseline/yolov8n.pt:/app/baseline/yolov8n.pt:ro
+      # Mount input videos
+      - ./baseline/videos:/app/baseline/videos:ro
+      # Persist outputs back to host
+      - ./baseline/output:/app/baseline/output
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+    restart: "no"
+
+  # ── Optimized multi-camera pipeline ─────────────────────────
+  # Startup order:
+  #   1. export_onnx.py  → converts yolov8n.pt to yolov8n.onnx
+  #   2. main_optimized.py → full multi-camera tracking pipeline
+  optimized:
+    profiles: [optimized]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: multicam-tracker:latest
+    working_dir: /app/optimized
+    command: ["sh", "-c", "python export_onnx.py && python main_optimized.py"]
+    <<: *gpu
+    volumes:
+      # .pt weight — read-only input for export_onnx.py
+      - ./optimized/yolov8n.pt:/app/optimized/yolov8n.pt:ro
+      # .onnx is WRITTEN by export_onnx.py — writable so it persists to host
+      - ./optimized/yolov8n.onnx:/app/optimized/yolov8n.onnx
+      # Mount input videos
+      - ./optimized/videos:/app/optimized/videos:ro
+      # Persist outputs back to host
+      - ./optimized/output:/app/optimized/output
+      # Cache torchreid pretrained weights
+      - torch_cache:/tmp/torch
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+      # Set to False to force CPU/ONNX mode (no GPU needed)
+      - USE_GPU=True
+    restart: "no"
+
+# ─────────────────────────────────────────────────────────────
+# Named volumes
+# ─────────────────────────────────────────────────────────────
+volumes:
+  torch_cache:

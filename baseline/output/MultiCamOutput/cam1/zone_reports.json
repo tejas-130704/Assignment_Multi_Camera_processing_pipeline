@@ -1,0 +1,55 @@
+[
+    {
+        "timestamp": "2026-02-20 09:41:18.435437",
+        "zones": {
+            "no-zones": {
+                "occupancy_count": 9,
+                "density_level": "High",
+                "alert_triggered": true,
+                "track_ids": [
+                    "T05",
+                    "T01",
+                    "T03",
+                    "T02",
+                    "T08",
+                    "T07"
+                ]
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-20 09:42:38.033838",
+        "zones": {
+            "no-zones": {
+                "occupancy_count": 5,
+                "density_level": "High",
+                "alert_triggered": true,
+                "track_ids": [
+                    "T09",
+                    "T10",
+                    "T04",
+                    "T01",
+                    "T03"
+                ]
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-20 09:43:28.460934",
+        "zones": {
+            "no-zones": {
+                "occupancy_count": 8,
+                "density_level": "Medium",
+                "alert_triggered": false,
+                "track_ids": [
+                    "T11",
+                    "T10",
+                    "T01",
+                    "T03",
+                    "T02",
+                    "T08"
+                ]
+            }
+        }
+    }
+]

@@ -1,0 +1,83 @@
+[
+    {
+        "timestamp": "2026-02-20 13:53:16.356783",
+        "zones": {
+            "no-zones": {
+                "avg_occupancy": 5.18,
+                "current_occupancy": 7,
+                "unique_visitors": 7,
+                "track_ids": [
+                    "102",
+                    "106",
+                    "10",
+                    "107",
+                    "78",
+                    "48",
+                    "122"
+                ],
+                "density_level": "High",
+                "alert_triggered": true
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-20 13:53:18.838470",
+        "zones": {
+            "no-zones": {
+                "avg_occupancy": 5.31,
+                "current_occupancy": 6,
+                "unique_visitors": 6,
+                "track_ids": [
+                    "130",
+                    "170",
+                    "106",
+                    "48",
+                    "187",
+                    "188"
+                ],
+                "density_level": "High",
+                "alert_triggered": true
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-20 13:53:20.301060",
+        "zones": {
+            "no-zones": {
+                "avg_occupancy": 2.8,
+                "current_occupancy": 3,
+                "unique_visitors": 3,
+                "track_ids": [
+                    "224",
+                    "226",
+                    "48"
+                ],
+                "density_level": "Medium",
+                "alert_triggered": false
+            }
+        }
+    },
+    {
+        "timestamp": "2026-02-20 13:53:22.320776",
+        "zones": {
+            "no-zones": {
+                "avg_occupancy": 6.64,
+                "current_occupancy": 9,
+                "unique_visitors": 9,
+                "track_ids": [
+                    "226",
+                    "229",
+                    "233",
+                    "236",
+                    "238",
+                    "239",
+                    "48",
+                    "246",
+                    "248"
+                ],
+                "density_level": "High",
+                "alert_triggered": true
+            }
+        }
+    }
+]

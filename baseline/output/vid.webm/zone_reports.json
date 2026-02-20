@@ -1,0 +1,10 @@
+[
+    {
+        "timestamp": "2026-02-19 15:21:05.056326",
+        "zones": {
+            "no-zones": {
+                "occupancy_count": 9,
+                "density_level": "High",
+                "alert_triggered": true,
+                "track_ids": [
+                    

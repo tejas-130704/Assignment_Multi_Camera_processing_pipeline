@@ -1,0 +1,39 @@
+# ─── Python cache ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ─── ML Model weights (mounted as volumes at runtime) ─────────
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+*.pickle
+
+# ─── Video files (mounted as volumes at runtime) ───────────────
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flv
+
+# ─── Generated outputs ────────────────────────────────────────
+baseline/output/
+optimized/output/
+
+# ─── IDE / OS noise ───────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ─── Git ──────────────────────────────────────────────────────
+.git/
+.gitignore
+
+# ─── Docker artifacts themselves ──────────────────────────────
+Dockerfile
+docker-compose.yml
+.dockerignore
